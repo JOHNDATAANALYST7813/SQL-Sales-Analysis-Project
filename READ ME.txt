@@ -1,6 +1,6 @@
-# 📊 Global Superstore Sales Analysis Using SQL
+    Global Superstore Sales Analysis Using SQL
 
-## 🧭 Project Overview
+   Project Overview
 This project explores the Global Superstore dataset to uncover patterns in revenue, customer behavior, regional performance, product profit distribution, and monthly sales trends.  
 The goal is to demonstrate practical SQL skills through real business questions that reflect day-to-day data analysis work.
 
@@ -12,38 +12,35 @@ The analysis incorporates:
 - Subqueries for multi-stage calculations
 - Business-focused interpretation of results
 
----
 
-## 🛠 Tools & Technologies
-| Component | Choice |
-|----------|--------|
-| Query Language | **SQL (MySQL)** |
-| Dataset | Global Superstore |
-| Environment | MySQL Workbench / VS Code |
-| Visualization (optional) | Excel / Power BI |
 
----
+  🛠 Tools & Technologies
+ Query Language ;SQL (MySQL)
+ Dataset  ;Global Superstore 
+ Environment;  MySQL Workbench 
 
-## 🎯 Key Business Questions Answered
 
-| Question | Techniques Used |
-|---------|----------------|
-| Which countries generate the highest sales and profit? | Aggregation & Grouping |
-| Who are the most profitable customers? | Grouping & Sorting |
-| Which sub-categories are unprofitable? | HAVING Clause |
-| What are the top-selling products within each category? | CTE + Row Ranking |
-| How does sales performance trend over time? | Date Conversion + Running Totals |
-| How does each region contribute to monthly revenue? | CTE + Window Function + Percent Contribution |
 
----
 
-## 💡 Key Insights (Data Story)
+ Key Business Questions Answered
 
-1. **Sales and profitability vary significantly across regions**, with some regions contributing a much higher share of monthly revenue.
-2. **A small number of products drive the majority of revenue** within each category — top 3 products can represent 50–70% of category sales.
-3. **Certain sub-categories show negative average profit**, indicating pricing or cost issues that may require strategy adjustments.
-4. **Customer purchasing behavior reveals high-value segments**, where a small number of customers contribute disproportionately to revenue.
-5. **Seasonal and monthly sales trends** show fluctuations that could inform inventory planning and targeted promotions.
+ Question and Techniques Used 
+ Which countries generate the highest sales and profit? - Aggregation & Grouping 
+ Who are the most profitable customers? - Grouping & Sorting 
+ Which sub-categories are unprofitable? - HAVING Clause 
+ What are the top-selling products within each category? - CTE + Row Ranking 
+ How does sales performance trend over time?-Date Conversion + Running Totals 
+ How does each region contribute to monthly revenue? - CTE + Window Function + Percent Contribution 
+
+
+
+ Key Insights (Data Story)
+
+1. Sales and profitability vary significantly across regions, with some regions contributing a much higher share of monthly revenue.
+2. A small number of products drive the majority of revenue within each category — top 3 products can represent 50–70% of category sales.
+3. Certain sub-categories show negative average profit, indicating pricing or cost issues that may require strategy adjustments.
+4. Customer purchasing behavior reveals high-value segments, where a small number of customers contribute disproportionately to revenue.
+5. Seasonal and monthly sales trends show fluctuations that could inform inventory planning and targeted promotions.
 
 These insights support:
 - Targeted marketing
@@ -51,14 +48,14 @@ These insights support:
 - Customer segmentation strategies
 - Profit margin and pricing improvements
 
----
 
-## 🧠 Representative SQL Queries
 
-### 1) Top 3 Best-Selling Products in Each Category  
-Using **CTEs + ROW_NUMBER() + Percent Contribution**
+ Representative SQL Queries
 
-```sql
+ 1) Top 3 Best-Selling Products in Each Category  
+Using CTEs + ROW_NUMBER() + Percent Contribution
+
+sql
 WITH ProductSales AS (
     SELECT 
         Category,
@@ -97,3 +94,8 @@ SELECT
 FROM RankedProducts
 WHERE rn <= 3
 ORDER BY Category, Product_Total_Sales DESC;
+
+
+
+by JOHN ANALYST
+
